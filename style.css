@@ -68,7 +68,7 @@ main {
     font-size: 14px;
 }
 .botao:hover {
-    background-color: #1f3452;
+    background-color: #34588f;
 }
 .cardapio {
     margin-top: 5px;
@@ -76,7 +76,7 @@ main {
 .cardapio h2 {
     font-size: 24px;
     margin-bottom: 18px;
-    color: #1a3050;
+    color: #344c70;
 }
 .bolos {
     display: flex;
@@ -101,6 +101,66 @@ main {
 .bolo strong {
     font-size: 16px;
 }
+.encomenda {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.encomenda h2 {
+    font-size: 24px;
+    margin-bottom: 18px;
+    color: #344c70;
+}
+.caixa-encomenda {
+    background-color: white;
+    border: 1px solid #c5d9f2;
+    border-radius: 12px;
+    padding: 18px;
+    width: 435px;
+}
+.caixa-encomenda p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+label {
+    font-size: 12px;
+    font-weight: bold;
+}
+input {
+    padding: 8px;
+    border: 1px solid #8daed8;
+    border-radius: 6px;
+    outline: none;
+}
+form button {
+    background-color: #5279b9;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 10px;
+    width: 67px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+form button:hover {
+    background-color: #34588f;
+}
+footer {
+    background-color: #5279b9;
+    color: white;
+    padding: 18px 8%;
+}
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
 @media (max-width: 700px) {
     nav {
         flex-direction: column;
@@ -120,5 +180,13 @@ main {
     }
     .bolo {
         width: 100%;
+    }
+    .caixa-encomenda {
+        width: 100%;
+    }
+    .rodape {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
     }
 }

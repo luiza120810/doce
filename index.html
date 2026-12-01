@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,35 +14,55 @@
             <ul>
                 <li><a href="#inicio">inicio</a></li>
                 <li><a href="#cardapio">cardapio</a></li>
+                <li><a href="#encomenda">encomenda</a></li>
             </ul>
         </nav>
     </header>
     <main>
         <section class="principal" id="inicio">
             <h1>bolos caseiros feitos com carinho</h1>
-            <p>encomende o seu bolo para aniversarios, cafes da tarde e momentos especiais</p>
-            <a href="#cardapio" class="botao">ver cardapio</a>
+            <p>encomende o seu bolo para aniversarios, cafes da tarde e momentos especiais.</p>
+            <a href="#encomenda" class="botao">fazer encomenda</a>
         </section>
         <section class="cardapio" id="cardapio">
             <h2>cardapio</h2>
             <div class="bolos">
                 <div class="bolo">
                     <h3>bolo de morango com chocolate</h3>
-                    <p>massa fofa com cobertura de chocolate</p>
+                    <p>massa fofa com cobertura de chocolate.</p>
                     <strong>R$ 50,00</strong>
                 </div>
                 <div class="bolo">
                     <h3>bolo de kitkat</h3>
-                    <p>recheio de chocolate e pedaços de kitkat</p>
+                    <p>recheio de chocolate e pedacos de kitkat.</p>
                     <strong>R$ 60,00</strong>
                 </div>
                 <div class="bolo">
                     <h3>bolo de limao</h3>
-                    <p>massa branca com recheio de pasta de limao</p>
+                    <p>massa branca com recheio de pasta de limao.</p>
                     <strong>R$ 40,00</strong>
                 </div>
             </div>
         </section>
+        <section class="encomenda" id="encomenda">
+            <h2>encomenda</h2>
+            <div class="caixa-encomenda">
+                <p>deixe seu nome e telefone que a doceria entra em contato para combinar o pedido.</p>
+                <form>
+                    <label for="nome">nome</label>
+                    <input type="text" id="nome" name="nome">
+                    <label for="telefone">telefone</label>
+                    <input type="tel" id="telefone" name="telefone">
+                    <button type="submit">enviar</button>
+                </form>
+            </div>
+        </section>
     </main>
+    <footer>
+        <div class="rodape">
+            <strong>doce desejo</strong>
+            <p>telefone para encomendas: (48) 90000-0000</p>
+        </div>
+    </footer>
 </body>
 </html>
